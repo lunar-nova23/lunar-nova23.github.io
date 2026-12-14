@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美股之家－kenvue_Kenvue美股行情_Kenvue公司介绍</title>
+<meta name="description" content="美股之家－kenvue专栏，聚焦Kenvue美股行情、公司介绍与消费健康板块动态，提供Kenvue业务解析、品牌矩阵与投资参考资讯。">
+<meta name="keywords" content="美股之家,kenvue,Kenvue美股,消费健康,品牌矩阵">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="美股之家－kenvue｜Kenvue美股行情与公司介绍">
+<meta property="og:description" content="美股之家－kenvue专栏，聚焦Kenvue美股行情、公司介绍与消费健康板块动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6e6b;
+  --brand-dark:#0a4d4b;
+  --brand-light:#d8efee;
+  --accent:#e08b3c;
+  --accent-soft:#fbe9d6;
+  --ink:#16232b;
+  --ink-soft:#455a66;
+  --line:#dbe4e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,110,107,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.6vw,1.75rem);}
+h3{font-size:clamp(1.05rem,2vw,1.2rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.2rem;}
+.section{padding:3.4rem 0;}
+.section-alt{background:#ffffff;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:64px;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.55rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark);}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+nav ul{
+  display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;
+}
+nav a{
+  font-size:.95rem;color:var(--ink-soft);font-weight:500;
+  padding:.3rem 0;border-bottom:2px solid transparent;
+}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+/* Hero */
+.hero{
+  background:linear-gradient(140deg,#0a4d4b 0%,#0f6e6b 55%,#158c86 100%);
+  color:#eafaf7;padding:4rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(224,139,60,.35),transparent 70%);
+  border-radius:50%;
+}
+.hero .wrap{position:relative;z-index:2;}
+.hero h1{color:#fff;}
+.hero p.lead{color:#d5eeeb;font-size:1.05rem;max-width:640px;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;}
+.hero-badges span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  color:#eafaf7;font-size:.82rem;padding:.35rem .8rem;border-radius:999px;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem;}
+.btn{
+  display:inline-block;border-radius:10px;padding:.72rem 1.4rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:none;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#3a1f05;}
+.btn-primary:hover{background:#eda25a;color:#3a1f05;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,139,60,.35);}
+.btn-ghost{background:transparent;color:#eafaf7;border:1px solid rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;}
+/* Grid cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 8px rgba(22,35,43,.03);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd9d7;}
+.card h3{margin-top:.2rem;}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;letter-spacing:.06em;
+  background:var(--accent-soft);color:#8a4d13;border-radius:6px;
+  padding:.18rem .55rem;margin-bottom:.7rem;font-weight:600;
+}
+.card .meta{font-size:.8rem;color:#7c8d96;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);}
+.card p{margin:.4rem 0 .8rem;}
+/* figure */
+.figure-block{
+  display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;
+}
+.figure-block figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.figure-block figcaption{font-size:.8rem;color:#7c8d96;padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line);}
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:800;}
+.stat span{font-size:.82rem;color:#6d8089;}
+/* Filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .5rem .3rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;font-family:inherit;
+  width:170px;color:var(--ink);background:transparent;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.82rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.empty-state{
+  display:none;padding:1.4rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:#7c8d96;background:#fffceb;font-size:.92rem;
+}
+/* List rows */
+.rows{display:flex;flex-direction:column;gap:1rem;}
+.row{
+  display:grid;grid-template-columns:92px 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;transition:border-color .18s ease,box-shadow .18s ease;
+}
+.row:hover{border-color:#bcd9d7;box-shadow:var(--shadow);}
+.row .date{
+  text-align:center;color:var(--brand);font-weight:700;line-height:1.3;
+}
+.row .date span{display:block;font-size:.72rem;color:#8a9aa3;font-weight:400;}
+.row h3{margin:0 0 .25rem;font-size:1rem;}
+.row p{margin:0;font-size:.88rem;}
+.row .arrows{color:var(--accent);font-size:1.2rem;}
+/* FAQ */
+.faq{border-top:1px solid var(--line);}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);padding:1.1rem 2rem 1.1rem 0;
+  position:relative;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q::after{
+  content:"+";position:absolute;right:.4rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.3rem;transition:transform .2s ease;
+}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-a p{padding:0 0 1.1rem;font-size:.92rem;}
+/* interaction buttons */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.liked{background:#fdecec;border-color:#e0796f;color:#b4372b;}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a4d13;}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#eafaf7;padding:.7rem 1.3rem;
+  border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:200;
+  box-shadow:0 10px 30px rgba(10,77,75,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* top button */
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:120;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;
+}
+.to-top.show{display:block;}
+/* Footer */
+footer.site{
+  background:#0b3332;color:#b9d9d6;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+footer.site h3{color:#fff;font-size:1rem;}
+footer.site a{color:#cde6e3;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.foot-grid li{margin-bottom:.5rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  font-size:.8rem;color:#8fb5b2;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(11,51,50,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal.show{display:flex;}
+.modal-inner{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-inner h3{margin-top:0;}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:none;background:none;
+  font-size:1.3rem;cursor:pointer;color:#7c8d96;
+}
+.modal-close:hover{color:var(--ink);}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .figure-block{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav{
+    position:absolute;left:0;right:0;top:64px;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.open{max-height:420px;}
+  nav ul{flex-direction:column;gap:0;padding:.4rem 1.2rem;}
+  nav li{border-bottom:1px solid var(--line);}
+  nav li:last-child{border-bottom:none;}
+  nav a{display:block;padding:.85rem 0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .row{grid-template-columns:1fr;gap:.5rem;}
+  .row .date{text-align:left;font-size:.85rem;}
+  .row .arrows{display:none;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .foot-grid{grid-template-columns:1fr;}
+  .section{padding:2.6rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>美股之家－kenvue</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">品牌概览</a></li>
+        <li><a href="#brands">品牌矩阵</a></li>
+        <li><a href="#news">资讯速递</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#eafaf7;">消费健康 · 美股观察</span>
+      <h1>美股之家－kenvue：读懂Kenvue的消费健康版图</h1>
+      <p class="lead">Kenvue 是一家专注消费健康领域的国际企业，旗下汇聚多个家喻户晓的品牌。美股之家－kenvue 专栏以中文视角梳理 Kenvue 美股的业务结构、品牌矩阵与行业动态，帮助读者建立清晰、可追踪的认知框架。</p>
+      <div class="hero-badges">
+        <span>消费健康板块</span>
+        <span>品牌矩阵解析</span>
+        <span>市场资讯速递</span>
+        <span>长期观察视角</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#brands">浏览品牌矩阵</a>
+        <a class="btn btn-ghost" href="#news">查看最新资讯</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section class="section" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌概览</span>
+        <h2>Kenvue 是谁：从日常护理到家庭健康</h2>
+        <p>Kenvue 的业务聚焦于消费者日常健康护理，覆盖个人护理、皮肤健康、口腔护理、儿童护理与基础健康等多个场景。对关注美股之家－kenvue 的读者来说，理解它“贴近日常生活”的属性，是理解其商业模式的第一步。</p>
+      </div>
+
+      <div class="figure-block">
+        <div>
+          <h3>贴近生活的消费品逻辑</h3>
+          <p>与依赖单一爆款的模式不同，Kenvue 的品牌组合往往分布在药房、商超与电商货架上，通过高频复购形成相对稳定的需求基础。这类消费健康企业通常更重视渠道覆盖、品牌信任与产品迭代节奏。</p>
+          <p>美股之家－kenvue 在梳理资料时，会重点关注三条线索：一是核心品类的市场份额变化；二是新兴市场与电商渠道的拓展；三是产品组合的更新与品牌重塑。三条线索交织，构成观察 Kenvue 的基本坐标系。</p>
+          <p>需要说明的是，本站内容为公开信息整理与行业观察，不构成任何投资建议。读者在阅读 Kenvue 相关内容时，宜结合官方披露信息独立判断。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=70" alt="Kenvue 消费健康品牌日常护理产品陈列场景" loading="lazy" width="900" height="600">
+          <figcaption>消费健康产品多分布在药房与商超货架，贴近日常使用场景。</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="Kenvue 观察要点">
+        <div class="stat"><strong>多品类</strong><span>覆盖护理与健康场景</span></div>
+        <div class="stat"><strong>强渠道</strong><span>商超药房电商并行</span></div>
+        <div class="stat"><strong>高频次</strong><span>日常复购属性明显</span></div>
+        <div class="stat"><strong>全球化</strong><span>多区域市场布局</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section class="section section-alt" id="brands">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌矩阵</span>
+        <h2>Kenvue 旗下品牌与品类观察</h2>
+        <p>美股之家－kenvue 按品类整理 Kenvue 的品牌版图，帮助读者从“产品—场景—人群”的角度理解这家消费健康企业。以下内容为行业观察性描述，具体品牌归属与经营信息以官方披露为准。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="brandChips" role="group" aria-label="品类筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="skin">皮肤健康</button>
+          <button class="chip" data-cat="oral">口腔护理</button>
+          <button class="chip" data-cat="baby">儿童护理</button>
+          <button class="chip" data-cat="base">基础健康</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="brandSearch" placeholder="搜索品牌或品类…" aria-label="搜索品牌或品类">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="brandGrid">
+        <article class="card" data-cat="skin" data-key="皮肤健康 护肤 防晒 敏感肌">
+          <span class="tag">皮肤健康</span>
+          <h3>皮肤健康品类</h3>
+          <p>围绕清洁、保湿、防晒与敏感肌护理构建产品线，强调温和配方与日常可用性，是消费健康企业常见的核心板块之一。</p>
+          <div class="meta">关键词：温和护理 · 日常防晒</div>
+        </article>
+        <article class="card" data-cat="oral" data-key="口腔护理 牙膏 漱口水 牙齿">
+          <span class="tag">口腔护理</span>
+          <h3>口腔护理品类</h3>
+          <p>牙膏、牙刷与漱口水等基础口腔护理产品需求稳定，品牌认知与渠道陈列对购买决策影响明显。</p>
+          <div class="meta">关键词：日常清洁 · 渠道陈列</div>
+        </article>
+        <article class="card" data-cat="baby" data-key="儿童护理 婴儿 洗护 温和">
+          <span class="tag">儿童护理</span>
+          <h3>儿童护理品类</h3>
+          <p>面向婴幼儿与儿童群体的洗护产品，对成分安全与温和性要求较高，家长口碑与复购关系紧密。</p>
+          <div class="meta">关键词：温和配方 · 家长口碑</div>
+        </article>
+        <article class="card" data-cat="base" data-key="基础健康 止痛 感冒 家庭常备">
+          <span class="tag">基础健康</span>
+          <h3>基础健康品类</h3>
+          <p>家庭常备类健康产品覆盖日常不适缓解等场景，属于典型的低频决策、高频使用品类。</p>
+          <div class="meta">关键词：家庭常备 · 日常需求</div>
+        </article>
+        <article class="card" data-cat="skin" data-key="皮肤健康 面霜 身体乳 修护">
+          <span class="tag">皮肤健康</span>
+          <h3>身体与面部护理</h3>
+          <p>面霜、身体乳与修护类产品构成日常护理闭环，产品迭代节奏与消费者肤质需求变化密切相关。</p>
+          <div class="meta">关键词：修护 · 产品迭代</div>
+        </article>
+        <article class="card" data-cat="oral" data-key="口腔护理 儿童牙刷 美白 清新">
+          <span class="tag">口腔护理</span>
+          <h3>细分口腔需求</h3>
+          <p>围绕儿童牙刷、美白与清新口气等细分需求延展产品线，是口腔护理品牌常见的增长路径。</p>
+          <div class="meta">关键词：细分需求 · 产品延展</div>
+        </article>
+      </div>
+      <p class="empty-state" id="brandEmpty">没有找到匹配的品牌或品类，请尝试其他关键词，例如“皮肤”“口腔”。</p>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 觉得有用 <span id="likeCount">128</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯速递</span>
+        <h2>美股之家－kenvue 近期观察笔记</h2>
+        <p>以下为编辑整理的观察性内容，聚焦消费健康行业与 Kenvue 相关话题，帮助读者把握板块脉络。</p>
+      </div>
+
+      <div class="rows">
+        <article class="row">
+          <div class="date">12月<span>2026</span></div>
+          <div>
+            <h3>消费健康板块的“韧性”从何而来</h3>
+            <p>日常护理与家庭常备类产品需求相对稳定，行业讨论更多集中在渠道效率与品牌更新，而非短期波动。</p>
+          </div>
+          <span class="arrows" aria-hidden="true">›</span>
+        </article>
+        <article class="row">
+          <div class="date">11月<span>2026</span></div>
+          <div>
+            <h3>电商渠道对消费健康品牌的意义</h3>
+            <p>线上货架让细分品类更容易被看见，品牌需要在内容表达与产品说明上投入更多精力，以降低选择成本。</p>
+          </div>
+          <span class="arrows" aria-hidden="true">›</span>
+        </article>
+        <article class="row">
+          <div class="date">11月<span>2026</span></div>
+          <div>
+            <h3>从品牌组合看 Kenvue 的经营重心</h3>
+            <p>多品牌并行意味着资源分配需要更精细，核心品类的持续投入与边缘品类的取舍，是观察重点之一。</p>
+          </div>
+          <span class="arrows" aria-hidden="true">›</span>
+        </article>
+        <article class="row">
+          <div class="date">10月<span>2026</span></div>
+          <div>
+            <h3>温和配方成为皮肤护理的关键词</h3>
+            <p>敏感肌人群扩大，推动品牌在成分说明与测试披露上更加透明，消费者教育成为竞争的一部分。</p>
+          </div>
+          <span class="arrows" aria-hidden="true">›</span>
+        </article>
+        <article class="row">
+          <div class="date">10月<span>2026</span></div>
+          <div>
+            <h3>口腔护理的年轻化表达</h3>
+            <p>清新口气、美白与便携装等需求上升，品牌在包装与口味上的创新频率加快，试图触达更年轻的消费群体。</p>
+          </div>
+          <span class="arrows" aria-hidden="true">›</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data -->
+  <section class="section section-alt" id="data">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">数据观察</span>
+        <h2>用四个维度理解 Kenvue 的业务特征</h2>
+        <p>美股之家－kenvue 建议读者从品类、渠道、区域与品牌四个维度建立观察框架，而非只盯单一指标。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">维度一 · 品类</span>
+          <h3>品类结构决定需求稳定性</h3>
+          <p>皮肤健康、口腔护理与儿童护理等品类具备较强的日常属性，需求波动相对平缓。品类之间的毛利率与增长节奏差异，会直接影响整体经营表现。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维度二 · 渠道</span>
+          <h3>渠道组合影响触达效率</h3>
+          <p>商超、药房与电商各有优势：前两者提供信任与即时性，电商则利于长尾品类与内容种草。渠道结构的调整往往先于业绩变化出现。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维度三 · 区域</span>
+          <h3>区域布局带来增长弹性</h3>
+          <p>不同市场的消费习惯与监管环境差异较大，新兴市场的渗透率提升与成熟市场的份额维护，是两条并行的经营线索。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维度四 · 品牌</span>
+          <h3>品牌资产需要长期维护</h3>
+          <p>消费健康品牌依赖信任积累，一次质量事件或沟通失误都可能侵蚀长期资产。因此品牌管理与产品合规的重要性不言而喻。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于美股之家－kenvue 的常见问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Kenvue 主要经营哪些方向的业务？</button>
+          <div class="faq-a"><p>Kenvue 的业务集中在消费健康领域，涵盖皮肤健康、口腔护理、儿童护理与基础健康等方向，产品多面向日常护理场景，通过商超、药房与电商等渠道触达消费者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美股之家－kenvue 栏目的内容定位是什么？</button>
+          <div class="faq-a"><p>本栏目以中文视角整理 Kenvue 与消费健康行业相关的公开信息与观察笔记，侧重业务结构、品牌矩阵与板块动态，帮助读者建立认知框架，不提供任何投资建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何理解消费健康企业的“防御性”？</button>
+          <div class="faq-a"><p>日常护理与家庭常备类产品具有复购属性，需求相对稳定，因此常被视为防御性较强的品类。但品牌竞争、渠道变化与成本波动仍会影响经营表现，不能简单等同于低风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观察 Kenvue 时应关注哪些公开信息？</button>
+          <div class="faq-a"><p>可关注公司定期披露的经营数据、品牌与品类调整、区域市场进展以及行业监管变化。将这些信息与同业对比，通常比单看某一季度数字更有参考价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站内容可以转载吗？</button>
+          <div class="faq-a"><p>欢迎在注明来源并保留原文链接的前提下进行非商业性引用。商业用途请先通过页面底部的联系方式与我们沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / contact -->
+  <section class="section section-alt" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于本站</span>
+        <h2>美股之家－kenvue 的编辑原则</h2>
+        <p>我们相信，理解一家消费健康企业，需要耐心与结构化的信息整理。美股之家－kenvue 坚持以清晰、克制的方式呈现内容，避免夸张表述，也不对短期波动做过度解读。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>内容来源与边界</h3>
+          <p>本站内容基于公开资料与行业观察整理，涉及 Kenvue 的描述以官方披露为准。页面中的观点仅供交流，不构成投资、法律或医疗建议。</p>
+        </article>
+        <article class="card">
+          <h3>与读者沟通</h3>
+          <p>如果你对 Kenvue 的品牌矩阵或消费健康板块有不同看法，欢迎通过页面按钮提交反馈。我们会定期整理读者问题，并在后续观察笔记中回应。</p>
+          <div class="actions">
+            <button class="act" id="feedbackBtn">✉️ 提交反馈</button>
+            <button class="act" id="authorBtn">👤 作者信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>美股之家－kenvue</h3>
+        <p style="color:#a9cdca;">以中文视角观察 Kenvue 与消费健康行业，整理品牌矩阵、业务结构与板块动态，帮助读者建立清晰认知。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#brands">品牌矩阵</a></li>
+          <li><a href="#news">资讯速递</a></li>
+          <li><a href="#data">数据观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>Kenvue美股</li>
+          <li>消费健康板块</li>
+          <li>Kenvue品牌矩阵</li>
+          <li>日常护理品类</li>
+          <li>美股之家</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 美股之家－kenvue · 内容仅供交流参考</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美股之家－kenvue",
+  "url":"https://example.com/kenvue",
+  "description":"美股之家－kenvue专栏，聚焦Kenvue美股行情、公司介绍与消费健康板块动态。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"美股之家－kenvue"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  if(navToggle&&siteNav){
+    navToggle.addEventListener('click',function(){
+      var open=siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    siteNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // chips filter + search
+  var chips=document.querySelectorAll('#brandChips .chip');
+  var cards=document.querySelectorAll('#brandGrid .card');
+  var searchInput=document.getElementById('brandSearch');
+  var empty=document.getElementById('brandEmpty');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=(searchInput&&searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=activeCat==='all'||card.getAttribute('data-cat')===activeCat;
+      var key=(card.getAttribute('data-key')||'')+' '+(card.textContent||'').toLowerCase();
+      var qOk=!q||key.toLowerCase().indexOf(q)>-1;
+      var ok=catOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    if(empty)empty.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-cat')||'all';
+      applyFilter();
+    });
+  });
+  var searchBtn=document.getElementById('searchBtn');
+  if(searchBtn)searchBtn.addEventListener('click',function(){applyFilter();showToast('已按关键词筛选品牌');});
+  if(searchInput)searchInput.addEventListener('input',applyFilter);
+
+  // like
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  if(likeBtn&&likeCount){
+    likeBtn.addEventListener('click',function(){
+      liked=!liked;
+      var n=parseInt(likeCount.textContent,10)||0;
+      likeCount.textContent=liked?n+1:Math.max(0,n-1);
+      likeBtn.classList.toggle('liked',liked);
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'感谢认可，已点赞':'已取消点赞');
+    });
+  }
+
+  // save
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  if(saveBtn){
+    saveBtn.addEventListener('click',function(){
+      saved=!saved;
+      saveBtn.classList.toggle('saved',saved);
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏本页';
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已收藏本页':'已取消收藏');
+    });
+  }
+
+  // copy
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');}).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('链接：'+url);
+      }
+    });
+  }
+
+  // share
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      showToast('已生成分享提示，可粘贴到社交平台');
+    });
+  }
+
+  // FAQ
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    if(!q||!a)return;
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  // modal
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,body){
+    if(!modal)return;
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modal.classList.add('show');
+  }
+  function closeModal(){if(modal)modal.classList.remove('show');}
+  if(modalClose)modalClose.addEventListener('click',closeModal);
+  if(modal)modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  var authorBtn=document.getElementById('authorBtn');
+  if(authorBtn){
+    authorBtn.addEventListener('click',function(){
+      openModal('作者信息','美股之家－kenvue 编辑组：长期关注消费健康与美股品牌研究，负责本专栏的资料整理与内容维护。联系方式：editor@example.com');
+    });
+  }
+  var feedbackBtn=document.getElementById('feedbackBtn');
+  if(feedbackBtn){
+    feedbackBtn.addEventListener('click',function(){
+      openModal('反馈已记录','感谢你的反馈。我们已记录本次提交，将在整理后于后续观察笔记中回应相关问题。');
+    });
+  }
+
+  // to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(!toTop)return;
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  if(toTop)toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
